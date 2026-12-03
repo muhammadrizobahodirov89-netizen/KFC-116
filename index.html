@@ -1,0 +1,529 @@
+<!doctype html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>KFC O'zbekiston — Qarsildoq Tovuq Yetkazib Berish</title>
+    <meta
+      name="description"
+      content="KFC taomlarini onlayn buyurtma qiling: mashhur basketlar, Zinger burgerlar, tvisterlar va issiq qanotchalar 25 daqiqada eshigingizda."
+    />
+    <meta property="og:title" content="KFC O'zbekiston — Qarsildoq Tovuq Yetkazib Berish" />
+    <meta
+      property="og:description"
+      content="11 xil ziravor bilan tayyorlangan qarsildoq tovuq taomlari onlayn buyurtma va tezkor yetkazib berish."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/src/styles.css" />
+  </head>
+  <body>
+    <!-- Slim dismissible promo bar -->
+    <div id="promo-bar" class="promo-bar" role="region" aria-label="Maxsus taklif">
+      <div class="container promo-inner">
+        <p class="promo-text">
+          150 000 so'mdan yuqori buyurtmalarga yetkazib berish bepul · Promo-kod: <strong>KFC2026</strong> (-10%)
+        </p>
+        <button
+          id="close-promo-btn"
+          class="promo-close"
+          type="button"
+          aria-label="Aksiya xabarini yopish"
+        >
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M18 6L6 18M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- 3-Zone Top Navigation Bar -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#top" class="brand-wordmark" aria-label="KFC Bosh sahifa">KFC</a>
+
+        <nav class="main-nav" aria-label="Asosiy navigatsiya">
+          <a href="#menyu" class="nav-link">Menyu</a>
+          <a href="#kombo" class="nav-link" data-jump-category="Kombo">Kombo</a>
+          <a href="#retsept" class="nav-link">Retsept</a>
+          <a href="#filiallar" class="nav-link">Filiallar</a>
+        </nav>
+
+        <div class="header-action">
+          <button
+            id="open-cart-btn"
+            class="btn-primary cart-trigger"
+            type="button"
+            aria-haspopup="dialog"
+            aria-controls="cart-drawer"
+          >
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z" />
+              <line x1="3" y1="6" x2="21" y2="6" />
+              <path d="M16 10a4 4 0 0 1-8 0" />
+            </svg>
+            <span>Savat</span>
+            <span id="header-cart-count" class="cart-count-num">0</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="top">
+      <!-- Hero Showcase -->
+      <section class="hero-section">
+        <div class="container hero-grid">
+          <div class="hero-content">
+            <p class="hero-kicker">Toshkent · 25 daqiqada issiq yetkazib berish</p>
+            <h1 class="hero-title">11 xil ziravor bilan qarsildoq tovuq taomlari</h1>
+            <p class="hero-subtitle">
+              Har kuni yangi, 100% halol tovuq go'shtidan tayyorlanadigan mashhur basketlar, Zinger burgerlar va issiq tvisterlar. Hoziroq buyurtma bering.
+            </p>
+            <div class="hero-actions">
+              <a href="#menyu" class="btn-primary btn-lg">Menyuni ko'rish</a>
+              <button id="hero-featured-btn" type="button" class="btn-secondary btn-lg">
+                Bayram Basket tanlash
+              </button>
+            </div>
+          </div>
+
+          <div class="hero-media-wrap">
+            <div class="hero-image-frame">
+              <img
+                src="/src/assets/images/hero_kfc_bucket_feast_1796272220048.jpg"
+                alt="Qarsildoq tovuq bo'laklari, kartoshka fri va souslar bilan KFC bayram basketi"
+                class="hero-image"
+                referrerpolicy="no-referrer"
+              />
+              <div class="hero-image-scrim" aria-hidden="true"></div>
+              <div class="hero-caption">
+                <span class="hero-caption-label">Eng ko'p sotiladigan · 24 bo'lak</span>
+                <strong class="hero-caption-price">169 000 so'm</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4-Column Proof Strip directly below hero split -->
+        <div class="container">
+          <div class="proof-strip" aria-label="Xizmat ko'rsatkichlari">
+            <div class="proof-item">
+              <span class="proof-value">25 daq</span>
+              <span class="proof-label">O'rtacha yetkazib berish vaqti</span>
+            </div>
+            <div class="proof-item">
+              <span class="proof-value">100%</span>
+              <span class="proof-label">Sertifikatlangan halol mahsulot</span>
+            </div>
+            <div class="proof-item">
+              <span class="proof-value">11 xil</span>
+              <span class="proof-label">Maxfiy ziravorlar aralashmasi</span>
+            </div>
+            <div class="proof-item">
+              <span class="proof-value">14 ta</span>
+              <span class="proof-label">Shahar bo'ylab faol filiallar</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Menu & Product Catalog -->
+      <section id="menyu" class="catalog-section">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <p class="section-kicker">Onlayn menyu</p>
+              <h2 class="section-title">Bugun nima buyurtma qilasiz?</h2>
+            </div>
+
+            <div class="catalog-controls">
+              <div class="search-box">
+                <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <circle cx="11" cy="11" r="8" />
+                  <path d="m21 21-4.3-4.3" />
+                </svg>
+                <input
+                  id="search-input"
+                  type="search"
+                  class="search-input"
+                  placeholder="Taom nomini qidiring..."
+                  aria-label="Taom qidirish"
+                />
+              </div>
+
+              <select id="sort-select" class="sort-select" aria-label="Narx bo'yicha saralash">
+                <option value="featured">Ommabop tartib</option>
+                <option value="price-asc">Arzondan qimmatga</option>
+                <option value="price-desc">Qimmatdan arzonga</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Category Segmented Control -->
+          <div id="category-tabs" class="category-tabs" role="tablist" aria-label="Taom toifalari">
+            <button type="button" role="tab" class="tab-btn active" data-category="Barchasi" aria-selected="true">
+              Barchasi
+            </button>
+            <button type="button" role="tab" class="tab-btn" data-category="Basketlar" aria-selected="false">
+              Basketlar
+            </button>
+            <button type="button" role="tab" class="tab-btn" data-category="Burgerlar" aria-selected="false">
+              Burgerlar
+            </button>
+            <button type="button" role="tab" class="tab-btn" data-category="Tvisterlar" aria-selected="false">
+              Tvisterlar
+            </button>
+            <button type="button" role="tab" class="tab-btn" data-category="Qanotchalar" aria-selected="false">
+              Qanotchalar
+            </button>
+            <button type="button" role="tab" class="tab-btn" data-category="Kombo" aria-selected="false">
+              Kombo
+            </button>
+            <button type="button" role="tab" class="tab-btn" data-category="Gazaklar" aria-selected="false">
+              Gazaklar va ichimlik
+            </button>
+          </div>
+
+          <!-- Product Grid -->
+          <div id="product-grid" class="product-grid" aria-live="polite"></div>
+
+          <!-- Empty Filter State -->
+          <div id="empty-state" class="empty-state hidden">
+            <p class="empty-title">So'rovingiz bo'yicha taom topilmadi</p>
+            <p class="empty-desc">Boshqa toifani tanlang yoki qidiruv so'zini tozalang.</p>
+            <button id="reset-filters-btn" type="button" class="btn-secondary">Barcha menyuni ko'rsatish</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Craftsmanship & Branch Pickup Section -->
+      <section id="retsept" class="story-section">
+        <div class="container story-grid">
+          <div class="story-block">
+            <p class="section-kicker">Sifat standarti</p>
+            <h2 class="section-title">Har bir bo'lak qo'lda panirlanadi</h2>
+            <p class="story-copy">
+              Biz muzlatilgan yarim tayyor mahsulotlardan foydalanmaymiz. Har bir tovuq bo'lagi oshxonamizning o'zida 11 xil ziravor bilan tayyorlanib, maxsus bosimli qozonlarda tillarang qarsildoq bo'lguncha pishiriladi.
+            </p>
+            <div class="story-metrics">
+              <div class="story-metric">
+                <span class="metric-num">175 °C</span>
+                <span class="metric-txt">Pishirish harorati nazorati</span>
+              </div>
+              <div class="story-metric">
+                <span class="metric-num">2 soat</span>
+                <span class="metric-txt">Maksimal saqlash muddati</span>
+              </div>
+              <div class="story-metric">
+                <span class="metric-num">Termo</span>
+                <span class="metric-txt">Issiq saqlovchi qadoqlash</span>
+              </div>
+            </div>
+          </div>
+
+          <div id="filiallar" class="branches-block">
+            <p class="section-kicker">Filiallar va olib ketish</p>
+            <h2 class="section-title">Yaqin filialni tanlang</h2>
+            <p class="branches-desc">Buyurtmani olib ketish uchun qulay manzilni belgilang — navbatsiz tayyorlab qo'yamiz.</p>
+            <div id="branch-list" class="branch-list"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <span class="brand-wordmark">KFC</span>
+          <p class="footer-note">Toshkent va O'zbekiston bo'ylab qarsildoq tovuq taomlari.</p>
+        </div>
+
+        <div class="footer-links">
+          <a href="#menyu">Menyu</a>
+          <a href="#retsept">Sifat</a>
+          <a href="#filiallar">Filiallar</a>
+          <a href="tel:+998712005555">+998 71 200 55 55</a>
+        </div>
+
+        <p class="footer-copy">© 2026 KFC O'zbekiston · Har kuni 09:00 – 23:45</p>
+      </div>
+    </footer>
+
+    <!-- Product Detail Modal (PDP) -->
+    <div id="pdp-backdrop" class="modal-backdrop hidden" aria-hidden="true">
+      <div
+        id="pdp-modal"
+        class="pdp-modal"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="pdp-title"
+      >
+        <button id="pdp-close-btn" class="modal-close" type="button" aria-label="Oynani yopish">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M18 6L6 18M6 6l12 12" />
+          </svg>
+        </button>
+
+        <div class="pdp-layout">
+          <div id="pdp-media" class="pdp-media"></div>
+
+          <div class="pdp-details">
+            <p id="pdp-meta" class="pdp-meta"></p>
+            <h2 id="pdp-title" class="pdp-title"></h2>
+            <p id="pdp-desc" class="pdp-desc"></p>
+
+            <div class="pdp-option-group">
+              <p class="option-label">Ta'm darajasi</p>
+              <div id="pdp-spice-options" class="spice-segmented">
+                <button type="button" class="spice-btn active" data-spice="Original">Original</button>
+                <button type="button" class="spice-btn" data-spice="Achchiq">Achchiq (Hot)</button>
+              </div>
+            </div>
+
+            <div class="pdp-option-group">
+              <p class="option-label">Qo'shimchalar</p>
+              <div id="pdp-addons" class="addons-list">
+                <label class="addon-row">
+                  <span class="addon-check-wrap">
+                    <input type="checkbox" value="cheese" data-price="4000" data-label="Cheddar pishloq" />
+                    <span>Cheddar pishloq</span>
+                  </span>
+                  <span class="addon-price">+4 000 so'm</span>
+                </label>
+                <label class="addon-row">
+                  <span class="addon-check-wrap">
+                    <input type="checkbox" value="garlic-sauce" data-price="3500" data-label="Sarimsoq sousi" />
+                    <span>Sarimsoq sousi</span>
+                  </span>
+                  <span class="addon-price">+3 500 so'm</span>
+                </label>
+                <label class="addon-row">
+                  <span class="addon-check-wrap">
+                    <input type="checkbox" value="jalapeno" data-price="4000" data-label="Xalapenyo qalampiri" />
+                    <span>Xalapenyo qalampiri</span>
+                  </span>
+                  <span class="addon-price">+4 000 so'm</span>
+                </label>
+              </div>
+            </div>
+
+            <div class="pdp-buy-bar">
+              <div class="qty-stepper" aria-label="Miqdor">
+                <button id="pdp-qty-minus" type="button" class="qty-btn" aria-label="Kamaytirish">−</button>
+                <span id="pdp-qty-value" class="qty-value">1</span>
+                <button id="pdp-qty-plus" type="button" class="qty-btn" aria-label="Ko'paytirish">+</button>
+              </div>
+              <button id="pdp-add-btn" type="button" class="btn-primary pdp-add-btn">
+                Savatga qo'shish · <span id="pdp-total-price">0 so'm</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Slide-Over Cart & Checkout Drawer -->
+    <div id="cart-backdrop" class="drawer-backdrop hidden" aria-hidden="true"></div>
+    <aside
+      id="cart-drawer"
+      class="cart-drawer hidden"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="cart-drawer-title"
+    >
+      <div class="drawer-header">
+        <h2 id="cart-drawer-title" class="drawer-title">Savat</h2>
+        <button id="close-cart-btn" class="modal-close-inline" type="button" aria-label="Savatni yopish">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M18 6L6 18M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <!-- View 1: Cart Items -->
+      <div id="cart-items-view" class="drawer-body">
+        <div id="cart-empty" class="cart-empty">
+          <svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z" />
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <path d="M16 10a4 4 0 0 1-8 0" />
+          </svg>
+          <p class="cart-empty-title">Savatingiz hozircha bo'sh</p>
+          <p class="cart-empty-desc">Menyudan yoqqan taomlaringizni tanlang va buyurtma bering.</p>
+          <button id="browse-menu-btn" type="button" class="btn-primary">Menyuga qaytish</button>
+        </div>
+
+        <div id="cart-filled" class="cart-filled hidden">
+          <div id="cart-items-list" class="cart-items-list"></div>
+
+          <form id="promo-form" class="promo-form">
+            <input
+              id="promo-input"
+              type="text"
+              class="promo-input"
+              placeholder="Promo-kod (masalan: KFC2026)"
+              aria-label="Promo-kod"
+            />
+            <button type="submit" class="btn-secondary promo-apply-btn">Qo'llash</button>
+          </form>
+          <p id="promo-feedback" class="promo-feedback" aria-live="polite"></p>
+        </div>
+      </div>
+
+      <!-- View 2: Checkout Form -->
+      <div id="checkout-view" class="drawer-body hidden">
+        <button id="back-to-cart-btn" type="button" class="back-link">
+          ← Savatga qaytish
+        </button>
+
+        <form id="checkout-form" class="checkout-form" novalidate>
+          <div class="form-group">
+            <span class="option-label">Qabul qilish usuli</span>
+            <div class="delivery-segmented">
+              <button type="button" class="delivery-btn active" data-delivery="delivery">Yetkazib berish</button>
+              <button type="button" class="delivery-btn" data-delivery="pickup">Olib ketish</button>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="customer-name" class="field-label">Ismingiz</label>
+            <input
+              id="customer-name"
+              name="name"
+              type="text"
+              class="field-input"
+              placeholder="Masalan: Azizbek Karimov"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="customer-phone" class="field-label">Telefon raqam</label>
+            <input
+              id="customer-phone"
+              name="phone"
+              type="tel"
+              class="field-input"
+              placeholder="+998 90 123 45 67"
+              required
+            />
+          </div>
+
+          <div id="delivery-address-group" class="form-group">
+            <label for="customer-address" class="field-label">Yetkazib berish manzili</label>
+            <input
+              id="customer-address"
+              name="address"
+              type="text"
+              class="field-input"
+              placeholder="Tuman, ko'cha, uy va xonadon raqami"
+              required
+            />
+          </div>
+
+          <div id="pickup-branch-group" class="form-group hidden">
+            <label for="pickup-branch" class="field-label">Filialni tanlang</label>
+            <select id="pickup-branch" name="branch" class="field-input">
+              <option value="Chilonzor — Bunyodkor 15">Chilonzor — Bunyodkor ko'chasi, 15</option>
+              <option value="Amir Temur — Shoh ko'chasi 48">Amir Temur — Shoh ko'chasi, 48</option>
+              <option value="Tashkent City — Boulevard 4">Tashkent City — Boulevard, 4</option>
+              <option value="Samarqand Darvoza — Qoratosh 5A">Samarqand Darvoza — Qoratosh, 5A</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <span class="option-label">To'lov turi</span>
+            <div class="payment-options">
+              <label class="payment-option">
+                <input type="radio" name="payment" value="Naqd pul (Kuryerga)" checked />
+                <span>Naqd pul (Kuryerga)</span>
+              </label>
+              <label class="payment-option">
+                <input type="radio" name="payment" value="Click / Payme" />
+                <span>Click / Payme</span>
+              </label>
+              <label class="payment-option">
+                <input type="radio" name="payment" value="Uzcard / Humo terminal" />
+                <span>Uzcard / Humo terminal</span>
+              </label>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="order-note" class="field-label">Kuryer uchun izoh (ixtiyoriy)</label>
+            <input
+              id="order-note"
+              name="note"
+              type="text"
+              class="field-input"
+              placeholder="Domofon kodi, mo'ljal..."
+            />
+          </div>
+
+          <p id="checkout-error" class="form-error hidden" role="alert"></p>
+        </form>
+      </div>
+
+      <!-- View 3: Order Confirmed Receipt -->
+      <div id="order-success-view" class="drawer-body hidden">
+        <div class="success-receipt">
+          <div class="success-icon-box" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+              <polyline points="20 6 9 17 4 12" />
+            </svg>
+          </div>
+          <p class="success-kicker" id="receipt-order-id">Buyurtma #KFC-1042 tasdiqlandi</p>
+          <h3 class="success-title">Taomingiz tayyorlanmoqda</h3>
+          <p class="success-desc" id="receipt-eta">
+            Oshxonamiz buyurtmani qabul qildi. Taxminiy vaqt: 25 daqiqa.
+          </p>
+          <div id="receipt-summary" class="receipt-summary"></div>
+          <button id="new-order-btn" type="button" class="btn-primary full-width">
+            Yangi buyurtma boshlash
+          </button>
+        </div>
+      </div>
+
+      <!-- Drawer Footer Totals -->
+      <div id="drawer-footer" class="drawer-footer hidden">
+        <div class="summary-rows">
+          <div class="summary-row">
+            <span>Taomlar narxi</span>
+            <span id="subtotal-val" class="tabular-num">0 so'm</span>
+          </div>
+          <div id="discount-row" class="summary-row discount-row hidden">
+            <span>Chegirma (10%)</span>
+            <span id="discount-val" class="tabular-num">-0 so'm</span>
+          </div>
+          <div class="summary-row">
+            <span>Yetkazib berish</span>
+            <span id="delivery-val" class="tabular-num">15 000 so'm</span>
+          </div>
+          <div class="summary-row summary-total">
+            <span>Jami to'lov</span>
+            <span id="total-val" class="tabular-num">0 so'm</span>
+          </div>
+        </div>
+
+        <button id="proceed-checkout-btn" type="button" class="btn-primary full-width">
+          Rasmiylashtirish
+        </button>
+        <button id="submit-order-btn" type="submit" form="checkout-form" class="btn-primary full-width hidden">
+          Buyurtmani tasdiqlash
+        </button>
+      </div>
+    </aside>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+    <script type="module" src="/src/app.js"></script>
+  </body>
+</html>

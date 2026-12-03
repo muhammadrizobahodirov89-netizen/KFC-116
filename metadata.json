@@ -1,0 +1,6 @@
+{
+  "name": "KFC O'zbekiston — Qarsildoq Tovuq Yetkazib Berish",
+  "description": "KFC taomlarini onlayn buyurtma qilish uchun tezkor va qulay veb-sayt: basketlar, burgerlar, tvisterlar va kombo to'plamlar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
